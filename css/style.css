@@ -1,0 +1,518 @@
+@import url('https://fonts.googleapis.com/css2?family=Shrikhand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Shrikhand&display=Jura:wght@700&family=Monomaniac+One&display=Zen+Maru+Gothic:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Barcode+39&family=Zen+Maru+Gothic:wght@400;700&display=swap');
+
+/* すべてのページに適用される設定 */
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 16px;
+  font-family: sans-serif;
+}
+body {
+  margin: 0 0 0 0;
+}
+p,li,td {
+  line-height: 1.7;
+}
+a:link {
+  color: #070fff;
+  text-decoration: none;
+}
+a:visited {
+  color: #070fff;
+  text-decoration: none;
+}
+a:hover {
+  color: #070fff;
+  text-decoration: underline;
+}
+a:active {
+  color: #070fff;
+  text-decoration: underline;
+}
+img {
+  max-width: 100%;
+}
+/* すべてのページに適用 - ヘッダー */
+.rogo {
+  text-align: center;
+  font-family: "Shrikhand", serif;
+  font-weight: 400;
+  font-style: normal; 
+  font-size: 5.2rem;
+}
+.nav ul {
+  font-family: "Monomaniac One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3rem;
+
+  margin: 20px 0 0 0;
+  padding: 0;
+  list-style-type: none;
+
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+.nav a:link {
+  color: #070fff;
+}
+a:visited {
+  color: #070fff;
+}
+a:hover {
+  color: #c7f44b;
+  text-decoration: none;
+}
+a:active {
+  color: #070fff;
+  text-decoration: none;
+}
+/* すべてのページに適用 - ヒーロー */
+.hero {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+}
+.home {
+  text-align: center;
+  margin: 30px auto 0 auto;
+}
+/* すべてのページに適用 - メイン */
+main {
+  margin: 70px auto 90px auto;
+  max-width: 1000px;
+}
+main h1 {
+  font-family: "Monomaniac One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4rem;
+  color: #070fff;
+  text-align: center;
+  
+  margin: 10px 0 20px 0;
+  border-bottom: 8px dotted #c7f44b;
+  padding: 0 0 6px 0;
+}
+main h2 {
+  font-family: "Zen Maru Gothic", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.8rem;
+  color: #070fff;
+  text-align: center;
+}
+main h3 {
+  font-family: "Zen Maru Gothic", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #515151;
+  font-size: 1.6rem;
+  text-align: center;
+}
+p {
+  font-family: "Zen Maru Gothic", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #515151;
+  font-size: 1rem;
+  text-align: center;
+}
+.Workimgs {
+  text-align: center;
+}
+.Workimg {
+  text-align: center;
+  margin: 10px auto;
+}
+.cont {
+  text-align: center;
+}
+/* すべてのページに適用 - フッター */
+.copy {
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+.ber {
+    position: absolute;
+    right: 0;
+
+    font-family: "Libre Barcode 39", system-ui;
+    font-weight: 400;
+    font-style: normal; 
+    font-size: 60px; 
+}
+.copyright {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin: 30px 0 0 0;
+  padding: 50px 0 80px 0;
+  background-color: #c7f44b;
+  color: #ffffff;
+}
+.gotop {
+  text-align: center;
+}
+/* 個別のスタイル */
+/* index.html */
+.home {
+  text-align: center;
+}
+
+p.img:hover {
+  opacity: 0.7;
+}
+
+.bg_pattern {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #f0e6ff;
+  opacity: 0.4;
+  z-index: -1;
+}
+.Boxes {
+  background-image:  linear-gradient(#5d39d3 2px, transparent 2px), linear-gradient(to right, #5d39d3 2px, #f0e6ff 2px);
+  background-size: 70px 70px;
+}
+.myname {
+  font-size: 1.5rem;
+  margin: 5px auto;
+}
+/* Works */
+.sen {
+  text-align: left;
+}
+h1.sen {
+  border-bottom: 3px solid #c7f44b;
+}
+p.sen {
+  margin: 0 0 50px 0;
+}
+
+.itiran {
+  width: 400px;
+  margin: 0 auto;
+  border-spacing: 50px 6px;
+
+  font-family: "Zen Maru Gothic", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #070fff;
+  font-size: 1.2rem;
+}
+.itiga {
+  width: 120px; 
+  height: 120px;
+}
+/* shop.html */
+.items {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+p.items {
+  font-size: 30px;
+}
+.shopga {
+  text-align: center;
+}
+p.shopfont {
+  font-size: 1.3rem;
+}
+/* contact.html */
+form {
+  margin: 0 auto;
+  max-width: 640px;
+}
+input[type="text"], textarea {
+  padding: 6px;
+  width: 100%;
+  font-size: 1rem;
+}
+textarea {
+  height: 140px;
+}
+.submit {
+  text-align: center;
+}
+input[type="submit"] {
+  border: none;
+  padding: 20px;
+  width: 200px;
+  background-color: #5d39d3;
+  color: #ffffff;
+  font-size: 1rem;}
+
+.radius-pixel-30 {
+  border-radius: 30px;
+}
+
+/* カルーセル全体 */
+.carousel {
+  /* 水平方向中央寄せ */
+  display: flex;
+  justify-content: center;
+}
+/* カルーセル内容 */
+.contains {
+  /* サイズは自由に変更してください。*/
+  /* 下の.slideも同じサイズにしてください。 */
+  width: 660px;
+  height: 660px;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+  list-style: none;
+}
+/* スライド切り換え用ラジオボタンは常に非表示 */
+.slide_select {
+  display: none;
+}
+/* 各スライド */
+.slide {
+  /* サイズは自由に変更してください。*/
+  /* 上の.containsも同じサイズにしてください。 */
+  width: 660px;
+  height: 660px;
+  position: absolute;
+  /* スライドの初期値は選択されていないので透明にしておく */
+  opacity: 0;
+}
+/* 前へ次へボタン */
+.scroll_button {
+  position: absolute;
+  display: block;
+  height: 30px;
+  width: 30px;
+  /* 縦中央から20px上の位置 */
+  top: 50%;
+  margin-top: -20px;
+/* 上辺と右辺のみ幅5pxの枠線 */
+  border-width: 5px 5px 0 0;
+  border-style: solid;
+  border-color: #fdfdfd;
+  cursor: pointer;
+  /* 普段はボタンはやや薄くする */
+  opacity: 0.5;
+  /* スライドよりも前面にする */
+  z-index: 3;
+}
+/* ホバー時にボタンを強調 */
+.scroll_button:hover {
+  opacity: 1;
+}
+/* 前へボタン */
+.scroll_prev {
+  left: 15px;
+  /* 上辺と右辺の枠線を回転して"＜"にする */
+  transform: rotate(-135deg);
+}
+/* 次へボタン */
+.scroll_next {
+  right: 15px;
+  /* 上辺と右辺の枠線を回転して"＞"にする */
+  transform: rotate(45deg);
+}
+/* スライド移動ボタンエリア */
+.move_controler {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+/* スライド移動の各ボタン */
+.button_move {
+  display: inline-block;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  border-radius: 100%;
+  cursor: pointer;
+  /* 普段はやや薄くする */
+  opacity: 0.5;
+  /* スライドより前面にする */
+  z-index: 2;
+}
+/* ホバー時はやや明るくする */
+.button_move:hover {
+  opacity: 0.75;
+}
+/* スライド移動ボタンの色 */
+.button_move {
+  background-color: #fdfdfd;
+}
+/* 1番目のスライド選択時 */
+/* 1番目のスライドの透明度を0にして表示する */
+.slide_select:nth-of-type(1):checked ~ .slide:nth-of-type(1) {
+  opacity: 1;
+}
+/* 1番目のスライドの前へ次へボタンの領域を */
+.slide_select:nth-of-type(1):checked
+  ~ .move_controler
+  .button_move:nth-of-type(1) {
+  opacity: 1;
+}
+.slide_select:nth-of-type(2):checked ~ .slide:nth-of-type(2) {
+  opacity: 1;
+}
+.slide_select:nth-of-type(2):checked
+  ~ .move_controler
+  .button_move:nth-of-type(2) {
+  opacity: 1;
+}
+
+/* モバイル対応 */
+@media(max-width: 767px) {
+    .rogo {
+      font-size: 4rem;
+    }
+    .nav ul {
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 2.2rem;
+    }
+    main {
+      padding: 0 4%;
+    }
+    /* index.html */
+    .hero.index {
+  padding: 28vh 0;
+    }
+    /* shop.html */
+    .items {
+      grid-template-columns: 1fr 1fr;
+    }
+    /* カルーセル内容 */
+.contains {
+  /* サイズは自由に変更してください。*/
+  /* 下の.slideも同じサイズにしてください。 */
+  width: 460px;
+  height: 460px;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+  list-style: none;
+}
+/* スライド切り換え用ラジオボタンは常に非表示 */
+.slide_select {
+  display: none;
+}
+/* 各スライド */
+.slide {
+  /* サイズは自由に変更してください。*/
+  /* 上の.containsも同じサイズにしてください。 */
+  width: 460px;
+  height: 460px;
+  position: absolute;
+  /* スライドの初期値は選択されていないので透明にしておく */
+  opacity: 0;
+}
+.ber {
+  font-family: "Libre Barcode 39", system-ui;
+  font-weight: 400;
+  font-style: normal; 
+  font-size: 50px;
+}
+}
+@media(max-width: 667px) {
+  .rogo {
+    font-size: 50px;
+  }
+  .nav ul {
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 25px;
+  }
+  main {
+    padding: 0 4%;
+  }
+  main h1 {
+    font-family: "Monomaniac One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3rem;
+    color: #070fff;
+    text-align: center;
+    
+    margin: 10px 0 20px 0;
+    border-bottom: 8px dotted #c7f44b;
+    padding: 0 0 6px 0;
+  }
+  main h2 {
+    font-family: "Zen Maru Gothic", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1.2rem;
+    color: #070fff;
+    text-align: center;
+  }
+  main h3 {
+    font-family: "Zen Maru Gothic", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #515151;
+    font-size: 1rem;
+    text-align: center;
+  }
+  p {
+    font-family: "Zen Maru Gothic", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #515151;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+  p.sen {
+    font-size: 0.8rem;
+  }
+  /* index.html */
+  .hero.index {
+padding: 28vh 0;
+  }
+  /* shop.html */
+  .items {
+    grid-template-columns: 1fr 1fr;
+  }
+  /* カルーセル内容 */
+.contains {
+/* サイズは自由に変更してください。*/
+/* 下の.slideも同じサイズにしてください。 */
+width: 460px;
+height: 460px;
+overflow: hidden;
+position: relative;
+padding: 0;
+list-style: none;
+}
+/* スライド切り換え用ラジオボタンは常に非表示 */
+.slide_select {
+display: none;
+}
+/* 各スライド */
+.slide {
+/* サイズは自由に変更してください。*/
+/* 上の.containsも同じサイズにしてください。 */
+width: 460px;
+height: 460px;
+position: absolute;
+/* スライドの初期値は選択されていないので透明にしておく */
+opacity: 0;
+}
+.ber {
+font-family: "Libre Barcode 39", system-ui;
+font-weight: 400;
+font-style: normal; 
+font-size: 50px;
+}
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | sticker book</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <!-- ヘッダー -->
+  <div class="bg_pattern Boxes"></div>
+
+  <header class="header">
+    <div class="rogo">
+      <a href="index.html">sticker book</a>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#Profile">Profile</a></li>
+        <li><a href="index.html#Works">Works</a></li>
+        <li><a href="Shop.html">Shop</a></li>
+        <li><a href="index.html#Contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ヘッダーここまで-->
+  <!-- メイン -->
+  <main>
+    <form action="result.html">
+        <p>
+        <label for="kind">お問い合わせの種類</label><br>
+        <select name="kind" id="kind">
+            <option value="1">お仕事のご相談</option>
+            <option value="2">ショップに関するお問い合わせ</option>
+            <option value="3">その他</option>
+        </select>
+    </p>
+    <p>
+    <label for="name">名前</label><br>
+    <input type="text" name="subject" placeholder="name" id="name">
+    </p>
+    <p>
+    <label for="tel">電話番号</label><br>
+    <input type="text" name="subject" placeholder="tel" id="tel">
+    </p>
+    <p>
+    <label for="mail">メールアドレス</label><br>
+    <input type="text" name="subject" placeholder="mail" id="mail">
+    </p>
+    <p>
+    <label for="message">内容</label><br>
+    <textarea name="message" id="message"></textarea>
+    </p>
+    <p class="submit">
+    <input type="submit" value="送信">
+    </p>
+    </form>
+  </main>
+  <!-- メインここまで -->
+  <!-- フッター -->
+  <footer>
+    <div class="gotop">
+      <a href="#top"><img src="images/top.png" alt="トップへ戻る"></a>
+    </div>
+
+    <div class="copyright">
+    <p class="copy">&copy; sticker book</p>
+    <p class="ber">milk<!--好きな飲み物--></p>
+    </div>
+  </footer>
+  <!-- フッターここまで　-->
+</body>
+</html>
